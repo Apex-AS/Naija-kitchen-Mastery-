@@ -1,0 +1,6 @@
+{
+  "name": "Naija Kitchen Mastery",
+  "description": "Cook Jollof, Egusi, Afang, Efo Riro, Moi Moi, Suya and more with ingredient guides and step-by-step video tutorials. Free Christmas Food Planner included.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
