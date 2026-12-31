@@ -1,6 +1,6 @@
 {
   "name": "Naija Kitchen Mastery",
-  "description": "Cook Jollof, Egusi, Afang, Efo Riro, Moi Moi, Suya, Pounded Yam and Chicken Stew with ingredient guides and step-by-step video tutorials. Free New Year Food Planner included.",
+  "description": "Cook Jollof, Egusi, Afang, Efo Riro, Moi Moi, Suya, Pounded Yam and Chicken Stew with ingredient guides and step-by-step video tutorials. Free Food Planner and hosting cheat sheet included.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
